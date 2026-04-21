@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "601436211260",
+    "project_id": "z-score-pro",
+    "storage_bucket": "z-score-pro.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:601436211260:android:3f89209df26a67c7e61b39",
+        "android_client_info": {
+          "package_name": "com.appqueue.myzong.abdul_khaliq"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDgNc6Np03GflPMjH1gKyrs4UKJIYMr2ck"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
